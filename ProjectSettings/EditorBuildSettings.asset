@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Demo Story.unity
+    guid: cfe77f810b58ed940bebcdd7decfd7df
+  - enabled: 1
+    path: Assets/Scenes/Demo.unity
+    guid: 2077edeadea034e45a503f7c9b655ff3
+  - enabled: 1
+    path: Assets/Scenes/Template.unity
+    guid: 3e3d074282e5cb141b742530b77409d4
+  - enabled: 1
+    path: Assets/Scenes/001.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/002.unity
+    guid: 4e0ce8823663542e38a0676496e1915f
+  - enabled: 1
+    path: Assets/Scenes/003.unity
+    guid: 8fc14890182954a5898c2b2032de4415
+  - enabled: 1
+    path: Assets/Scenes/004.unity
+    guid: 78aef0cb4faba4bc1b443ee7724bbbc5
+  m_configObjects:
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 2a7942f9b3e3040119907b2a12015a7a, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: b992d421fd7d4ca4cbb6eab266f1e43b, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
